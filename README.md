@@ -4,8 +4,6 @@
 
 - I'm Colombian (And Wayuu),nowadays living in Bogotá 🇨🇴
 
-- I tend to take the things easy
-
 - Open to work
 
 - Mostly using JavaScript, TypeScript, Python, C++ and Go
